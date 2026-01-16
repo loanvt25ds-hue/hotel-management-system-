@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15"
+      alignment="CENTER"
+      prefWidth="350"
+      prefHeight="300"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.RoomDetailController"
+      style="-fx-padding:20">
+
+    <Label fx:id="lblRoomNumber" style="-fx-font-size:18;-fx-font-weight:bold"/>
+    <Label fx:id="lblType"/>
+    <Label fx:id="lblPrice"/>
+    <Label fx:id="lblStatus"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="btnAction"/>
+        <Button text="Đóng" onAction="#close"/>
+    </HBox>
+</VBox>

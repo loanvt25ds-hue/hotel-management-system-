@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="550.0" prefWidth="400.0"
+            style="-fx-background-color: white; -fx-background-radius: 20; -fx-border-radius: 20; -fx-border-color: #dcdde1;"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.ServiceController">
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="15.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+            <children>
+                <Label fx:id="lblRoomNumber" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Phòng 101" />
+                <Separator prefWidth="200.0" />
+
+                <GridPane vgap="10.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="150.0" />
+                    </columnConstraints>
+                    <children>
+                        <Label text="Khách hàng:" />
+                        <Label fx:id="lblGuestName" text="Đang tải..." GridPane.columnIndex="1" />
+                        <Label text="Ngày nhận:" GridPane.rowIndex="1" />
+                        <Label fx:id="lblCheckInDate" text="--" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                    </children>
+                </GridPane>
+
+                <TableView fx:id="tvServices" prefHeight="200.0">
+                    <columns>
+                        <TableColumn fx:id="colName" prefWidth="130.0" text="Tên dịch vụ" />
+                        <TableColumn fx:id="colQuantity" prefWidth="70.0" text="Số lượng" />
+                        <TableColumn fx:id="colPrice" prefWidth="100.0" text="Đơn giá" />
+                    </columns>
+                </TableView>
+                <Button onAction="#handleAddService" prefHeight="40.0" prefWidth="200.0"
+                        style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 10;" text="Thêm dịch vụ" />
+
+                <Button onAction="#handleCheckout" prefHeight="40.0" prefWidth="200.0"
+                        style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-background-radius: 10;" text="Trả phòng" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

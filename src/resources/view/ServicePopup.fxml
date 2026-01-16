@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" prefWidth="500.0" style="-fx-padding: 20; -fx-background-color: white;" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ServiceController">
+    <children>
+        <Label fx:id="lblRoomTitle" text="Quản lý dịch vụ - Phòng 101" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #DAA520;"/>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <children>
+                <ComboBox fx:id="cbServices" prefWidth="200.0" promptText="Chọn dịch vụ"/>
+                <TextField fx:id="txtQuantity" prefWidth="60.0" promptText="SL" text="1"/>
+                <Button text="Thêm" onAction="#handleAddService" style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+            </children>
+        </HBox>
+
+        <TableView fx:id="tableServices" prefHeight="250.0">
+            <columns>
+                <TableColumn fx:id="colName" text="Tên dịch vụ" prefWidth="200.0"/>
+                <TableColumn fx:id="colPrice" text="Đơn giá" prefWidth="100.0"/>
+                <TableColumn fx:id="colQty" text="Số lượng" prefWidth="80.0"/>
+                <TableColumn fx:id="colTotal" text="Thành tiền" prefWidth="100.0"/>
+            </columns>
+        </TableView>
+
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <children>
+                <Label text="Tổng cộng:" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+                <Label fx:id="lblGrandTotal" text="0 VNĐ" style="-fx-font-size: 16px; -fx-text-fill: red; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <children>
+                <Button text="Xóa món" onAction="#handleDeleteService" style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+                <Button text="Đóng" onAction="#handleClose" prefWidth="80.0"/>
+            </children>
+        </HBox>
+    </children>
+</VBox>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox fx:id="roomCard" alignment="CENTER" prefHeight="120.0" prefWidth="150.0"
+      style="-fx-background-radius: 10; -fx-cursor: hand;"
+      xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <Label fx:id="lblRoomName" text="Phòng 101" style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+        <Label fx:id="lblRoomType" text="Phòng Đơn" />
+        <Label fx:id="lblStatus" text="Trống" style="-fx-font-size: 12px;" />
+    </children>
+    <padding>
+        <Insets all="10.0" />
+    </padding>
+</VBox>

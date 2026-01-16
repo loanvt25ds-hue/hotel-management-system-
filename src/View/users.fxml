@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #f8f9fa;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.UserController">
+    <children>
+        <VBox spacing="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+            <children>
+                <Label text="QUẢN LÝ NGƯỜI DÙNG / NHÂN VIÊN" textFill="#2c3e50">
+                    <font><Font name="System Bold" size="22.0" /></font>
+                </Label>
+
+                <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+                    <children>
+                        <VBox prefWidth="300.0" spacing="15.0" style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10; -fx-border-color: #ddd;">
+                            <children>
+                                <Label text="Thông tin chi tiết" style="-fx-font-weight: bold;" />
+                                <TextField fx:id="txtUsername" promptText="Tên đăng nhập" style="-fx-pref-height: 35;" />
+                                <PasswordField fx:id="txtPassword" promptText="Mật khẩu" style="-fx-pref-height: 35;" />
+                                <TextField fx:id="txtFullName" promptText="Họ và tên" style="-fx-pref-height: 35;" />
+                                <ComboBox fx:id="cbRole" prefWidth="Infinity" promptText="Vai trò (Role)" style="-fx-pref-height: 35;" />
+
+                                <Separator />
+
+                                <Button maxWidth="Infinity" onAction="#handleInsert" style="-fx-background-color: #27ae60; -fx-text-fill: white;" text="THÊM MỚI" />
+                                <Button maxWidth="Infinity" onAction="#handleUpdate" style="-fx-background-color: #2980b9; -fx-text-fill: white;" text="CẬP NHẬT" />
+                                <Button maxWidth="Infinity" onAction="#handleDelete" style="-fx-background-color: #e74c3c; -fx-text-fill: white;" text="XÓA" />
+                                <Button maxWidth="Infinity" onAction="#handleReset" style="-fx-background-color: #95a5a6; -fx-text-fill: white;" text="LÀM TRỐNG" />
+                            </children>
+                        </VBox>
+
+                        <VBox HBox.hgrow="ALWAYS" spacing="10.0">
+                            <children>
+                                <TextField fx:id="txtSearch" promptText="Tìm kiếm nhân viên..." style="-fx-pref-height: 35;" />
+                                <TableView fx:id="tableUsers" VBox.vgrow="ALWAYS">
+                                    <columns>
+                                        <TableColumn fx:id="colId" prefWidth="60.0" text="ID" />
+                                        <TableColumn fx:id="colUsername" prefWidth="120.0" text="Username" />
+                                        <TableColumn fx:id="colFullName" prefWidth="180.0" text="Họ Tên" />
+                                        <TableColumn fx:id="colRole" prefWidth="100.0" text="Vai Trò" />
+                                    </columns>
+                                </TableView>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

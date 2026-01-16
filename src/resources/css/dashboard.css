@@ -1,0 +1,115 @@
+.root {
+    -fx-font-family: "Segoe UI";
+}
+
+.top-bar {
+    -fx-padding: 15;
+    -fx-background-color: linear-gradient(to right, #f6d365, #fda085);
+}
+
+.app-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.btn-logout-gray {
+    /* Màu xám chuyên nghiệp */
+    -fx-background-color: #7f8c8d;
+    -fx-text-fill: white;
+
+    /* Làm nút to hơn */
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 40; /* Tăng khoảng cách lề trong để nút to ra */
+
+    /* Bo góc nhẹ nhàng */
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-logout-gray:hover {
+    /* Màu xám đậm hơn khi di chuột vào */
+    -fx-background-color: #95a5a6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 0);
+}
+/* MENU CONTAINER */
+.menu {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20;
+}
+
+/* MENU TITLE */
+.menu-title {
+    -fx-text-fill: #d4af37;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d4af37;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 15;
+    -fx-cursor: hand;
+}
+
+/* HOVER */
+.menu-btn:hover {
+    -fx-background-color: rgba(212, 175, 55, 0.15);
+    -fx-background-radius: 8;
+}
+
+/* BUTTON ĐANG CHỌN (NẾU CẦN) */
+.menu-btn:selected {
+    -fx-background-color: rgba(212, 175, 55, 0.25);
+}
+
+/* LOGOUT */
+.logout {
+    -fx-text-fill: #c0392b;
+}
+
+.page-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* ROOM CARD */
+.room-card {
+    -fx-padding: 15;
+    -fx-background-radius: 10;
+    -fx-pref-width: 200;
+}
+
+.free {
+    -fx-background-color: #e8f5e9;
+}
+
+.busy {
+    -fx-background-color: #fdecea;
+}
+
+.vip {
+    -fx-background-color: #f3e5f5;
+}
+/* Các phần trước giữ nguyên ... */
+
+.role-combo {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+}
+
+.role-combo .list-cell {
+    -fx-text-fill: #333;
+}
+
+.role-combo:focused {
+    -fx-border-color: #F3D2A0;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}

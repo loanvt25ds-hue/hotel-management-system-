@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.PrintInvoiceController"
+      spacing="10"
+      alignment="TOP_CENTER"
+      prefWidth="500">
+
+    <children>
+        <Label text="HÓA ĐƠN THANH TOÁN" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+        <GridPane hgap="20" vgap="5">
+            <children>
+                <Label text="Khách hàng:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <Label fx:id="printGuestName" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                <Label text="Số phòng:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <Label fx:id="printRoomNum" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                <Label text="Số đêm ở:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <Label fx:id="printStayNights" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            </children>
+        </GridPane>
+
+        <TableView fx:id="printTable" prefHeight="300">
+            <columns>
+                <TableColumn fx:id="colDesc" text="Nội dung" prefWidth="250"/>
+                <TableColumn fx:id="colQty" text="SL" prefWidth="50"/>
+                <TableColumn fx:id="colPrice" text="Đơn giá" prefWidth="100"/>
+                <TableColumn fx:id="colSubTotal" text="Thành tiền" prefWidth="100"/>
+            </columns>
+        </TableView>
+
+        <HBox alignment="CENTER_RIGHT">
+            <children>
+                <Label text="TỔNG CỘNG: " style="-fx-font-weight: bold;"/>
+                <Label fx:id="printGrandTotal" style="-fx-text-fill: red; -fx-font-size: 16px;"/>
+            </children>
+        </HBox>
+    </children>
+
+</VBox>

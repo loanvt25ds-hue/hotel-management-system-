@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController" prefHeight="700.0" prefWidth="1000.0">
+
+    <left>
+        <VBox spacing="10" style="-fx-background-color: #f8f9fa; -fx-padding: 15; -fx-border-color: #ddd; -fx-border-width: 0 1 0 0;">
+            <Label text="MENU" style="-fx-font-weight: bold; -fx-text-fill: #DAA520; -fx-font-size: 16px;"/>
+            <Button text="Sơ đồ phòng" onAction="#refreshDashboard" prefWidth="150" />
+            <Button text="Quản lý Phòng" prefWidth="150" />
+            <Button text="Dịch vụ" prefWidth="150" />
+            <Button text="Báo cáo" prefWidth="150" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Button text="Đăng xuất" style="-fx-text-fill: red;" prefWidth="150" />
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="SƠ ĐỒ PHÒNG KHÁCH SẠN" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+            <HBox spacing="15" alignment="CENTER_LEFT" style="-fx-background-color: #f4f4f4; -fx-padding: 10; -fx-background-radius: 5;">
+                <Label text="Lọc trạng thái:" style="-fx-font-weight: bold;"/>
+                <ToggleButton text="Tất cả" fx:id="btnAll" onAction="#handleFilter" selected="true">
+                    <toggleGroup><ToggleGroup fx:id="filterGroup"/></toggleGroup>
+                </ToggleButton>
+                <ToggleButton text="Phòng Trống" fx:id="btnAvailable" onAction="#handleFilter" toggleGroup="$filterGroup" style="-fx-text-fill: green;"/>
+                <ToggleButton text="Đang ở" fx:id="btnOccupied" onAction="#handleFilter" toggleGroup="$filterGroup" style="-fx-text-fill: red;"/>
+                <ToggleButton text="Đang dọn" fx:id="btnCleaning" onAction="#handleFilter" toggleGroup="$filterGroup" style="-fx-text-fill: orange;"/>
+
+                <Region HBox.hgrow="ALWAYS" />
+                <TextField fx:id="txtSearch" promptText="Nhập số phòng..." onKeyReleased="#handleSearch"/>
+            </HBox>
+
+            <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" style="-fx-background-color: transparent;">
+                <FlowPane fx:id="flowPaneRooms" hgap="20" vgap="20" />
+            </ScrollPane>
+        </VBox>
+    </center>
+
+</BorderPane>

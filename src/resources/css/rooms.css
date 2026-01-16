@@ -1,0 +1,39 @@
+.room-card {
+    -fx-padding: 15;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+    -fx-pref-width: 230;
+    -fx-pref-height: 140;
+}
+
+.room-card:hover {
+    -fx-opacity: 0.9;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.status-badge {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-padding: 4 10;
+    -fx-font-size: 11;
+}
+
+.room-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+}
+
+.room-guest {
+    -fx-text-fill: white;
+    -fx-font-size: 13;
+}
+
+.room-time {
+    -fx-background-color: rgba(255,255,255,0.25);
+    -fx-text-fill: white;
+    -fx-padding: 5 10;
+    -fx-background-radius: 20;
+    -fx-font-size: 12;
+}

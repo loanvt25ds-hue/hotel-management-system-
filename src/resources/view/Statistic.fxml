@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.StatisticController">
+    <children>
+        <VBox spacing="20.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <padding>
+                <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+            </padding>
+            <children>
+                <Label text="THỐNG KÊ DOANH THU &amp; CÔNG SUẤT">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+
+                <Separator prefWidth="200.0" />
+
+                <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+                    <children>
+                        <VBox style="-fx-border-color: #ddd; -fx-padding: 10;" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label text="Doanh thu hàng tháng (VND)">
+                                    <font>
+                                        <Font name="System Bold" size="14.0" />
+                                    </font>
+                                </Label>
+                                <BarChart fx:id="barChartRevenue" title="Doanh thu">
+                                    <xAxis>
+                                        <CategoryAxis label="Tháng" side="BOTTOM" />
+                                    </xAxis>
+                                    <yAxis>
+                                        <NumberAxis label="Số tiền" side="LEFT" />
+                                    </yAxis>
+                                </BarChart>
+                            </children>
+                        </VBox>
+
+                        <VBox prefWidth="350.0" style="-fx-border-color: #ddd; -fx-padding: 10;">
+                            <children>
+                                <Label text="Trạng thái phòng hiện tại">
+                                    <font>
+                                        <Font name="System Bold" size="14.0" />
+                                    </font>
+                                </Label>
+                                <PieChart fx:id="pieChartRoomStatus" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <GridPane hgap="20.0" style="-fx-background-color: #f4f4f4; -fx-padding: 15;">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                    <children>
+                        <Label fx:id="lblTotalRevenue" text="Tổng doanh thu: 0 VND" GridPane.columnIndex="0">
+                            <font> <Font name="System Bold" size="16.0" /> </font>
+                        </Label>
+                        <Label fx:id="lblTotalBookings" text="Tổng lượt thuê: 0" GridPane.columnIndex="1">
+                            <font> <Font name="System Bold" size="16.0" /> </font>
+                        </Label>
+                        <Label fx:id="lblOccupancyRate" text="Tỷ lệ lấp đầy: 0%" GridPane.columnIndex="2">
+                            <font> <Font name="System Bold" size="16.0" /> </font>
+                        </Label>
+                    </children>
+                </GridPane>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

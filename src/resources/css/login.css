@@ -1,0 +1,110 @@
+/* ================= ROOT BACKGROUND (QUAN TRỌNG) ================= */
+/* Đổi tên .login-bg thành .root để áp dụng cho toàn bộ cửa sổ */
+.root {
+    /* Thay đường dẫn ảnh của bạn vào đây */
+    -fx-background-image: url('../images/73B67C98-4178-4E6B-BFB1-7C2C1A9C7BCB.jpg');
+
+    /* Bắt buộc: Giúp ảnh luôn tràn kín màn hình 100% */
+    -fx-background-size: cover;
+
+    /* Canh giữa ảnh */
+    -fx-background-position: center center;
+
+    /* Không lặp lại */
+    -fx-background-repeat: no-repeat;
+
+    /* BẮT BUỘC: Xóa khoảng trắng mặc định của Scene */
+    -fx-padding: 0;
+}
+
+/* ================= LOGIN CARD (KHUNG MỜ GIỮA) ================= */
+.login-card {
+    /* Hiệu ứng kính mờ (Glassmorphism) */
+    -fx-background-color: rgba(0, 0, 0, 0.4); /* Màu đen mờ để chữ trắng/vàng nổi hơn */
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.2); /* Viền mỏng sáng nhẹ */
+    -fx-border-width: 1px;
+    -fx-padding: 40;
+
+    /* Đổ bóng cho khung nổi lên */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 10);
+}
+
+/* ================= TITLE ================= */
+.title {
+    -fx-font-family: "Segoe UI", sans-serif; /* Thêm font cho đẹp */
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e6c35c; /* VÀNG ĐỒNG */
+
+    /* Thêm bóng chữ để dễ đọc trên nền ảnh */
+    -fx-effect: dropshadow(gaussian, black, 2, 1.0, 0, 0);
+}
+
+/* ================= SUB TITLE ================= */
+.subtitle {
+    -fx-text-fill: #dddddd; /* Màu xám sáng cho dễ đọc trên nền tối */
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 20 0; /* Cách xa các ô nhập liệu một chút */
+}
+
+/* ================= INPUT FIELDS ================= */
+.text-field,
+.password-field,
+.combo-box {
+    -fx-pref-width: 420;
+    -fx-pref-height: 45;
+    -fx-background-color: rgba(255, 255, 255, 0.9); /* Trắng đục */
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-font-size: 14px;
+    -fx-padding: 0 15;
+}
+
+/* Khi bấm vào ô nhập liệu thì viền sáng lên */
+.text-field:focused,
+.password-field:focused,
+.combo-box:focused {
+    -fx-border-color: #e6c35c;
+    -fx-background-color: #ffffff;
+}
+
+/* ================= LOGIN BUTTON ================= */
+.login-button {
+    -fx-pref-width: 200;
+    -fx-pref-height: 45;
+    -fx-background-color: #e6c35c;   /* Vàng nhạt */
+    -fx-background-radius: 22;       /* Bo tròn */
+    -fx-text-fill: #2c3e50;          /* Chữ màu tối */
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+/* Hover: Khi di chuột vào */
+.login-button:hover {
+    -fx-background-color: #d4af37;   /* Vàng đậm hơn */
+    -fx-effect: dropshadow(gaussian, rgba(230, 195, 92, 0.4), 10, 0, 0, 0); /* Phát sáng nhẹ */
+}
+
+/* Pressed: Khi nhấn xuống */
+.login-button:pressed {
+    -fx-background-color: #b39225;
+    -fx-translate-y: 1; /* Hiệu ứng nút bị lún xuống */
+}
+
+/* ================= LINKS (Quên mật khẩu...) ================= */
+.link {
+    -fx-text-fill: #e6c35c;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-underline: false;
+}
+
+.link:hover {
+    -fx-underline: true;
+    -fx-text-fill: #ffd700;
+}

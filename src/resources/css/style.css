@@ -1,0 +1,19 @@
+.root-container {
+    /* Màu nền Gradient từ xanh đậm sang xanh nhạt */
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #4ca1af);
+    -fx-padding: 30;
+}
+
+.form-container {
+    -fx-background-color: rgba(255, 255, 255, 0.9); /* Trắng trong suốt nhẹ */
+    -fx-background-radius: 15; /* Bo góc */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 10); /* Tạo bóng đổ */
+    -fx-padding: 25;
+}
+
+.button-save {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+}
